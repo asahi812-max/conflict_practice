@@ -2,4 +2,3 @@
 
 apple
 takuya
-hirano
